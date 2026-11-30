@@ -121,7 +121,7 @@ def google_callback():
             # Update user info if needed
             if not user.google_id:
                 user.google_id = google_id
-            if avatar and not user.avatar_url:
+            if avatar:
                 user.avatar_url = avatar
             db.session.commit()
 

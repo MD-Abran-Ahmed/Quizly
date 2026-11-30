@@ -134,7 +134,7 @@
 
     <!-- User Profile Strip -->
     <div class="sidebar-user">
-      <img src="{{ current_user.avatar_url or ('https://api.dicebear.com/7.x/initials/svg?seed=' + current_user.name + '&backgroundColor=d6bc83&textColor=111110') }}" alt="Avatar" class="user-avatar">
+      <img src="{{ current_user.avatar_url or ('https://api.dicebear.com/7.x/initials/svg?seed=' + current_user.name + '&backgroundColor=d6bc83&textColor=111110') }}" alt="Avatar" class="user-avatar" referrerpolicy="no-referrer" onerror="this.onerror=null; this.src='https://api.dicebear.com/7.x/initials/svg?seed={{ current_user.name | urlencode }}&backgroundColor=d6bc83&textColor=111110';">
       <div class="user-details">
         <div class="user-name">{{ current_user.name }}</div>
         <div class="user-email">{{ current_user.email }}</div>
